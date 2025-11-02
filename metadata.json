@@ -1,0 +1,7 @@
+{
+  "name": "LingoAI: Learn English with AI",
+  "description": "A comprehensive and free application for learning English, powered by AI. It targets all age groups, offering a personalized and interactive learning experience to develop reading, writing, listening, and speaking skills.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

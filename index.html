@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LingoAI: Learn English with AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        arabic: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            DEFAULT: 'hsl(210, 90%, 50%)',
+                            dark: 'hsl(210, 90%, 60%)',
+                            light: 'hsl(210, 90%, 95%)',
+                            kid: 'hsl(340, 90%, 50%)',
+                            'kid-dark': 'hsl(340, 90%, 60%)',
+                        },
+                        secondary: {
+                            DEFAULT: 'hsl(180, 70%, 40%)',
+                            dark: 'hsl(180, 70%, 50%)',
+                            kid: 'hsl(45, 100%, 55%)',
+                            'kid-dark': 'hsl(45, 100%, 65%)',
+                        },
+                        background: {
+                            light: 'hsl(0, 0%, 100%)',
+                            dark: 'hsl(220, 15%, 15%)',
+                            kid: 'hsl(45, 100%, 95%)',
+                            'kid-dark': 'hsl(220, 15%, 10%)',
+                        },
+                        text: {
+                            light: 'hsl(220, 15%, 20%)',
+                            dark: 'hsl(0, 0%, 95%)',
+                            kid: 'hsl(220, 25%, 30%)',
+                            'kid-dark': 'hsl(0, 0%, 85%)',
+                        },
+                        card: {
+                            light: 'hsl(0, 0%, 100%)',
+                            dark: 'hsl(220, 15%, 20%)',
+                            kid: 'hsl(0, 0%, 100%)',
+                            'kid-dark': 'hsl(220, 15%, 18%)',
+                        },
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: 0, transform: 'translateY(10px)' },
+                            '100%': { opacity: 1, transform: 'translateY(0)' },
+                        },
+                    },
+                    animation: {
+                        fadeIn: 'fadeIn 0.5s ease-out forwards',
+                    },
+                },
+            },
+        };
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-background-light dark:bg-background-dark">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
